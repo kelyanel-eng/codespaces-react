@@ -1,29 +1,34 @@
-import './App.css';
+/*
+//programaçap para internet - PPI
+// professor: guilherme 
+*/
+// introduçao ao javascript
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
-    </div>
-  );
-}
+console.log('bem vindo a PPI!');
 
-export default App;
+//variaveis
+let name = 'mayara';
+let age = 17;
+let isStudent = true;
+
+const PI 3.14; // nao pode mudar o valor
+PI = 4;
+console.log(PI);
+
+//Operadores atitmeticos + - * ** %
+let x = 5 + 5; //soma
+let y = '5' +5; //concatenação
+let z = 'Hello' + 5;
+
+console.log(x, y, z);
+console.log(typeof x);
+
+//operadores relacionais 
+console.log('5' == 5); //compara tipo ou valor
+console.log('5' === 5); //compara tipo e valor
+
+//ativar o formatador prettier
+// ALT + SHIFT + F
+ 
+//operadores de inclemento
+console.log(x);
